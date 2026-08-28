@@ -1,0 +1,11 @@
+{
+  "url": "https://example.com/some-page",
+  "target_outer_html": "<button class=\"buy-now\" data-id=\"1234\">Buy Now</button>",
+  "match_as_substring": true,
+  "discord_webhook_url": "https://discord.com/api/webhooks/XXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "discord_user_id": "123456789012345678",
+  "check_interval_seconds": 10,
+  "headless": true,
+  "stop_after_first_hit": true,
+  "profile_dir": "./chrome_profile"
+}
